@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f3b2e">
+  <title>Santa's Sack | Christmas Toy Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Santa's Sack home"><span class="brand-icon">🎅</span><span>Santa's Sack</span>  </a>
+  
+     
+      <div class="progress-wrap" aria-label="Game progress">
+        <div class="progress-meta"><span id="round-label">ROUND 1 / 10</span><span id="score-label">⭐ 0</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+    </header>
+
+    <section class="screen start-screen active" id="start-screen">
+      <div class="snow snow-one">❄</div><div class="snow snow-two">✦</div><div class="snow snow-three">❄</div>
+      <div class="start-copy">
+        <p class="eyebrow">A LITTLE CHRISTMAS CHALLENGE</p>
+        <h1>Santa's<br><em>Sack!</em></h1>
+        <p class="intro">Help Santa pack the right toys. Read, look, remember and collect stars!</p>
+        <div class="how-to">
+          <div><span>📖</span><b>Read</b><small>Look at the words</small></div>
+          <div><span>👆</span><b>Choose</b><small>Tap or drag a toy</small></div>
+          <div><span>⭐</span><b>Shine</b><small>Earn 10 stars</small></div>
+        </div>
+        <button class="primary-btn" id="start-btn">Let's play! <span>➜</span></button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="moon">✦</div><div class="hero-tree">🎄</div>
+        <div class="hero-santa">🎅</div>
+        <div class="hero-sack"><span>🎁</span><span>🧸</span><span>🚂</span></div>
+        <div class="ground"></div>
+      </div>
+    </section>
+
+    <section class="screen game-screen" id="game-screen">
+      <div class="game-heading">
+        <div class="round-chip"><span id="round-number">01</span><span class="round-divider">/</span><span>10</span></div>
+        <div class="task-heading"><p class="eyebrow" id="task-type">READ & DRAG</p><h2 id="task-title">Find the right present!</h2></div>
+        <div class="star-counter"><span>⭐</span><b id="star-count">0</b></div>
+      </div>
+
+      <div class="instruction-row">
+        <div class="santa-avatar" aria-hidden="true">🎅</div>
+        <div class="speech-bubble"><span class="bubble-tail"></span><p id="santa-message">Put the red car in the sack.</p><div class="speech-hint" id="speech-hint">🎁 Find the toy and drag it to the sack.</div></div>
+      </div>
+
+      <div class="play-area" id="play-area">
+        <div class="toy-zone" id="toy-zone" aria-label="Toys"></div>
+        <div class="sack-zone">
+          <div class="sack-label">SANTA'S SACK</div>
+          <div class="sack" id="sack" aria-label="Drop the correct toy here" tabindex="0">
+            <div class="sack-mouth"></div><div class="sack-knot">✦</div>
+            <div class="sack-toys" id="sack-toys"><span class="sack-placeholder">🎁</span></div>
+            <div class="sack-patch">S</div>
+          </div>
+          <p class="drop-caption" id="drop-caption">DROP IT HERE!</p>
+        </div>
+      </div>
+
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+      <div class="game-footer">
+        <span class="tiny-tip" id="tiny-tip">💡 Look carefully!</span>
+        <button class="next-btn" id="next-btn" disabled>Next <span>➜</span></button>
+      </div>
+    </section>
+
+    <section class="screen finish-screen" id="finish-screen">
+      <div class="finish-sparkles">✦ ❄ ✧ ❄ ✦</div>
+      <div class="burst-sack" id="burst-sack"><span>🎁</span><span>🧸</span><span>🚂</span><span>🎈</span><span>🎄</span><span>🪁</span></div>
+      <p class="eyebrow">MISSION COMPLETE</p>
+      <h2>Santa is so<br><em>proud of you!</em></h2>
+      <p class="finish-message" id="finish-message">You helped Santa pack the presents!</p>
+      <div class="final-score"><span>⭐</span><strong id="final-stars">10</strong><small>STARS</small></div>
+      <div class="finish-ribbon">MERRY CHRISTMAS! 🎄</div>
+      <button class="primary-btn" id="play-again-btn">Play again <span>↻</span></button>
+    </section>
+    <footer class="footer-note">MADE WITH CHRISTMAS MAGIC by Arina <span>✦</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
